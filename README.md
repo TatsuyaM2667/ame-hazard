@@ -52,7 +52,7 @@ zig fetch --save git+https://github.com/TatsuyaM2667/ame-hazard
 ```zig
 const dep = b.dependency("ame-hazard", .{ .target = target, .optimize = optimize });
 b.installArtifact(dep.artifact("ame-hazard")); // コマンドを自分のものと一緒に入れる
-exe.root_module.addImport("ame-hazard", dep.module("ame-hazard")); // 中の部品(hazard・weather)を @import("ame-hazard") で使う
+exe.root_module.addImport("ame-hazard", dep.module("ame-hazard")); // 中の部品(hazard・weather・run)を @import("ame-hazard") で使う
 ```
 
 ## このリポジトリについて
